@@ -1,6 +1,6 @@
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 import { motion, useScroll, useTransform, AnimatePresence } from 'framer-motion'
-import { Phone, Menu, X, ChevronDown } from 'lucide-react'
+import { Phone, Menu, X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 
 const navLinks = [
@@ -13,14 +13,9 @@ const navLinks = [
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
-  const [scrolled, setScrolled] = useState(false)
   const { scrollY } = useScroll()
   const navBg = useTransform(scrollY, [0, 80], ['rgba(255,255,255,0)', 'rgba(255,255,255,0.95)'])
   const navShadow = useTransform(scrollY, [0, 80], ['none', '0 4px 30px rgba(0,0,0,0.06)'])
-
-  useEffect(() => {
-    return scrollY.on('change', (v) => setScrolled(v > 50))
-  }, [scrollY])
 
   const scrollTo = (href: string) => {
     setIsOpen(false)

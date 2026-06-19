@@ -36,7 +36,7 @@ function useHoverSliderContext() {
 export const HoverSlider = React.forwardRef<
   HTMLElement,
   React.HTMLAttributes<HTMLElement>
->(({ children, className, ...props }, _ref) => {
+>(({ children, className }, _ref) => {
   const [activeSlide, setActiveSlide] = React.useState<number>(0)
   const changeSlide = React.useCallback((index: number) => setActiveSlide(index), [])
   return (

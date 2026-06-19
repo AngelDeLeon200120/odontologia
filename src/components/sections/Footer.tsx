@@ -1,4 +1,3 @@
-import { motion } from 'framer-motion'
 import { Phone, Mail, MapPin, Clock } from 'lucide-react'
 
 const InstagramIcon = () => (
@@ -66,7 +65,7 @@ export function Footer() {
                   href={href}
                   className="w-9 h-9 rounded-xl bg-slate-800 hover:bg-sky-500 flex items-center justify-center text-slate-400 hover:text-white transition-all duration-200"
                 >
-                  <Icon size={16} />
+                  <Icon />
                 </a>
               ))}
             </div>

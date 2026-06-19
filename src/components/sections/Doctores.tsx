@@ -95,7 +95,7 @@ function DoctorCard({ doctor, index }: { doctor: (typeof DOCTORS)[0]; index: num
                 href={href}
                 className="w-9 h-9 rounded-xl glass flex items-center justify-center text-white hover:bg-sky-500/80 transition-colors"
               >
-                <Icon size={15} />
+                <Icon />
               </a>
             ))}
           </div>

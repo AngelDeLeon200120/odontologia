@@ -1,6 +1,6 @@
 "use client"
 
-import { Ref, forwardRef, useState, useEffect } from "react"
+import { useState, useEffect } from "react"
 import { motion, useMotionValue } from "framer-motion"
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
